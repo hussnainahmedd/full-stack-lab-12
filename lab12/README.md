@@ -3,7 +3,7 @@
 CS-301L Full Stack Web Development (Lab), Air University, Islamabad.
 
 A React app that explores posts from the JSONPlaceholder API. It also has a
-local Task Manager (Task 1), a Users section with safe nested properties
+local Task Manager (Task 1), a Users section showing Pakistani users with safe nested properties
 (Task 4A), an Accordion of posts with comments loaded only when an item is
 opened (Task 4B), and add/delete post forms (Task 5). Built with Vite +
 React (JavaScript), function components and Hooks only. No UI libraries and
@@ -43,10 +43,8 @@ App
 |     |           |-- Button (Delete)  DELETE /posts/:id
 |     |-- ButtonGroup (Previous / Next)
 |     |-- Spinner, ErrorMessage
-|-- UsersSection                   state: none (data from useFetch)
-      |-- useFetch                 GET /users
+|-- UsersSection                   state: none (Pakistani users from src/data/pakistaniUsers.js)
       |-- UserCard (one per user + one hard-coded user without address)
-      |-- Spinner, ErrorMessage
 ```
 
 ## Reusable components (src/components/ui/)

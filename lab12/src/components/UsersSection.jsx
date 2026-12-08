@@ -1,7 +1,4 @@
-import { API_URL } from '../config';
-import { useFetch } from '../hooks/useFetch';
-import ErrorMessage from './ui/ErrorMessage';
-import Spinner from './ui/Spinner';
+import { PAKISTANI_USERS } from '../data/pakistaniUsers';
 import UserCard from './UserCard';
 import styles from './UsersSection.module.css';
 
@@ -9,34 +6,17 @@ import styles from './UsersSection.module.css';
 // UserCard is safe: it must show the fallback texts and must not crash.
 const DEMO_USER = { id: 'demo', name: 'Demo User', email: 'demo@example.com' };
 
+// The users shown here are Pakistani users kept in the app (src/data/).
+// The posts on this page still come from the JSONPlaceholder API.
 function UsersSection() {
-  const { data: users, loading, error, refetch } = useFetch(`${API_URL}/users`);
-
-  if (loading) {
-    return (
-      <section className={styles.section}>
-        <h2>Users</h2>
-        <Spinner label="Loading users..." />
-      </section>
-    );
-  }
-  if (error) {
-    return (
-      <section className={styles.section}>
-        <h2>Users</h2>
-        <ErrorMessage message={error} onRetry={refetch} />
-      </section>
-    );
-  }
-
   return (
     <section className={styles.section}>
       <h2>Users</h2>
       <p className={styles.count}>
-        {users.length} users from the API, plus one hard-coded user without an address
+        {PAKISTANI_USERS.length} Pakistani users, plus one hard-coded user without an address
       </p>
       <div className={styles.grid}>
-        {users.map((user) => (
+        {PAKISTANI_USERS.map((user) => (
           <UserCard key={user.id} user={user} />
         ))}
         <UserCard key={DEMO_USER.id} user={DEMO_USER} />

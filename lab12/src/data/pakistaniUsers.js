@@ -1,0 +1,75 @@
+// Pakistani users shown in the Users section, in the same shape as the
+// JSONPlaceholder user objects (name, email, address.city, company.name,
+// address.geo.lat / lng), so UserCard renders them exactly the same way.
+export const PAKISTANI_USERS = [
+  {
+    id: 1,
+    name: 'Ahmed Khan',
+    email: 'ahmed.khan@example.com',
+    address: { city: 'Lahore', geo: { lat: '31.5204', lng: '74.3587' } },
+    company: { name: 'Lahore Tech Solutions' },
+  },
+  {
+    id: 2,
+    name: 'Fatima Zahra',
+    email: 'fatima.zahra@example.com',
+    address: { city: 'Karachi', geo: { lat: '24.8607', lng: '67.0011' } },
+    company: { name: 'Karachi Softworks' },
+  },
+  {
+    id: 3,
+    name: 'Bilal Hussain',
+    email: 'bilal.hussain@example.com',
+    address: { city: 'Islamabad', geo: { lat: '33.6844', lng: '73.0479' } },
+    company: { name: 'Islamabad Digital' },
+  },
+  {
+    id: 4,
+    name: 'Ayesha Malik',
+    email: 'ayesha.malik@example.com',
+    address: { city: 'Rawalpindi', geo: { lat: '33.5651', lng: '73.0169' } },
+    company: { name: 'PakSoft Technologies' },
+  },
+  {
+    id: 5,
+    name: 'Usman Ali',
+    email: 'usman.ali@example.com',
+    address: { city: 'Faisalabad', geo: { lat: '31.4504', lng: '73.1350' } },
+    company: { name: 'DesiDevs' },
+  },
+  {
+    id: 6,
+    name: 'Zainab Ahmed',
+    email: 'zainab.ahmed@example.com',
+    address: { city: 'Multan', geo: { lat: '30.1575', lng: '71.5249' } },
+    company: { name: 'Crescent IT' },
+  },
+  {
+    id: 7,
+    name: 'Hassan Raza',
+    email: 'hassan.raza@example.com',
+    address: { city: 'Peshawar', geo: { lat: '34.0151', lng: '71.5249' } },
+    company: { name: 'Khyber Soft' },
+  },
+  {
+    id: 8,
+    name: 'Maryam Siddiqui',
+    email: 'maryam.siddiqui@example.com',
+    address: { city: 'Quetta', geo: { lat: '30.1798', lng: '66.9750' } },
+    company: { name: 'Indus Software House' },
+  },
+  {
+    id: 9,
+    name: 'Ali Nawaz',
+    email: 'ali.nawaz@example.com',
+    address: { city: 'Sialkot', geo: { lat: '32.4945', lng: '74.5229' } },
+    company: { name: 'Punjab Code Labs' },
+  },
+  {
+    id: 10,
+    name: 'Sana Tariq',
+    email: 'sana.tariq@example.com',
+    address: { city: 'Hyderabad', geo: { lat: '25.3960', lng: '68.3578' } },
+    company: { name: 'Sindh Web Services' },
+  },
+];
