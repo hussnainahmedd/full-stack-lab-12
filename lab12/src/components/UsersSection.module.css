@@ -1,0 +1,14 @@
+.section {
+  margin-bottom: 32px;
+}
+
+.count {
+  margin: 0 0 16px;
+  color: #6b7280;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}

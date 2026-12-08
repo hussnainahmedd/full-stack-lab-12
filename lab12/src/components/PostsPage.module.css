@@ -1,0 +1,44 @@
+.section {
+  margin-bottom: 32px;
+}
+
+.search {
+  margin-bottom: 8px;
+}
+
+.count {
+  margin: 0 0 16px;
+  color: #6b7280;
+}
+
+.body {
+  margin: 0 0 8px;
+  color: #4b5563;
+}
+
+.new {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 1px 8px;
+  font-size: 0.7rem;
+  color: #166534;
+  background: #dcfce7;
+  border-radius: 999px;
+}
+
+.actions {
+  margin: 8px 0 4px;
+}
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.pageText {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
